@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//Prettyfleur//JWOrgLatest10//EN
+
+BEGIN:VEVENT
+UID:books-greek-mar2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260409
+SUMMARY:Books of the Christian Greek Scriptures Released in Four Languages During March 2026
+DESCRIPTION:A new set of Christian Greek Scripture books was released in four languages.
+URL:https://www.jw.org/en/news/releases/books-greek-mar2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gb-update-2-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260320
+SUMMARY:2026 Governing Body Update #2
+DESCRIPTION:A new Governing Body Update provided global spiritual and organizational news.
+URL:https://www.jw.org/en/news/releases/gb-update-2-2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:keep-in-mind-prison-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260306
+SUMMARY:Continue to “Keep in Mind Those in Prison”
+DESCRIPTION:A global reminder highlighted support for unjustly imprisoned Witnesses.
+URL:https://www.jw.org/en/news/releases/keep-in-mind-prison-2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:matthew-feb2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260303
+SUMMARY:Bible Book of Matthew Released in Four Languages During February 2026
+DESCRIPTION:The book of Matthew was released in four additional languages.
+URL:https://www.jw.org/en/news/releases/matthew-feb2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:storms-france-portugal-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260302
+SUMMARY:Powerful Storms Bring Destructive Winds and Rain to Parts of France and Portugal
+DESCRIPTION:Severe storms caused damage and disruption in France and Portugal.
+URL:https://www.jw.org/en/news/releases/storms-france-portugal-2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:brother-imprisoned-proof-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260225
+SUMMARY:“Proof That I Am on Jehovah’s Side” — Brother Imprisoned
+DESCRIPTION:A report highlighted the faith of a Witness imprisoned for his beliefs.
+URL:https://www.jw.org/en/news/releases/brother-imprisoned-proof-2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:pure-worship-auckland-2025@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260213
+SUMMARY:2025 “Pure Worship” Special Convention Series Concludes in Auckland, New Zealand
+DESCRIPTION:The global “Pure Worship” convention series concluded in Auckland.
+URL:https://www.jw.org/en/news/releases/pure-worship-auckland-2025/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:bible-books-jan2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260204
+SUMMARY:Bible Books Released in Two Languages During January 2026
+DESCRIPTION:Additional Bible books were released in two languages.
+URL:https://www.jw.org/en/news/releases/bible-books-jan2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:gb-update-1-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260130
+SUMMARY:2026 Governing Body Update #1
+DESCRIPTION:The first Governing Body Update of 2026 shared global announcements.
+URL:https://www.jw.org/en/news/releases/gb-update-1-2026/
+END:VEVENT
+
+BEGIN:VEVENT
+UID:ramapo-update-2-2026@jw.org
+DTSTAMP:20260415T170800Z
+DTSTART;VALUE=DATE:20260121
+SUMMARY:Ramapo Construction Update #2
+DESCRIPTION:A progress update was provided on the Ramapo construction project.
+URL:https://www.jw.org/en/news/releases/ramapo-update-2-2026/
+END:VEVENT
+
+END:VCALENDAR
